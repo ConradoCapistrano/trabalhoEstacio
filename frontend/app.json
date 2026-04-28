@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Barbearia do Mateus",
+    "slug": "barbearia-do-mateus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B35"
+    },
+    "android": {
+      "package": "com.mateus.barbearia",
+      "adaptiveIcon": {
+        "backgroundColor": "#FF6B35"
+      }
+    }
+  }
+}
